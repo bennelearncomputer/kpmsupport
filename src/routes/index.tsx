@@ -193,9 +193,9 @@ function Index() {
               <div className="mt-5 h-1 w-20 rounded-full bg-accent" />
               <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
                 PT. Karya Putra Mandiri menghadirkan keandalan energi melalui keahlian teknik
-                instalasi dan pabrikasi panel yang tak tertandingi. Kami berkomitmen memberikan
-                standar keamanan tertinggi (SNI/PUIL) untuk menjaga efisiensi dan kelancaran
-                operasional bisnis Anda.
+                instalasi, Perawatan dan pabrikasi panel . Kami berkomitmen memberikan standar
+                keamanan tertinggi (SNI/PUIL) untuk menjaga efisiensi dan kelancaran operasional
+                bisnis Anda.
               </p>
               <dl className="mt-8 grid grid-cols-2 gap-4 sm:max-w-md">
                 <div className="rounded-lg border border-border bg-surface p-4">
