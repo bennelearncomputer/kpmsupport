@@ -132,6 +132,44 @@
   --sidebar-ring: oklch(0.551 0.027 264.364);
 }
 
+/* KPM Electric brand system */
+:root {
+  --radius: 0.5rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.24 0.06 262);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.24 0.06 262);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.24 0.06 262);
+  --primary: oklch(0.32 0.11 264);
+  --primary-foreground: oklch(0.99 0.005 250);
+  --primary-deep: oklch(0.24 0.09 264);
+  --secondary: oklch(0.968 0.007 247.896);
+  --secondary-foreground: oklch(0.32 0.11 264);
+  --muted: oklch(0.973 0.006 248);
+  --muted-foreground: oklch(0.52 0.03 257);
+  --accent: oklch(0.79 0.16 82);
+  --accent-foreground: oklch(0.24 0.09 264);
+  --surface: oklch(0.978 0.004 247);
+  --border: oklch(0.915 0.012 255);
+  --input: oklch(0.915 0.012 255);
+  --ring: oklch(0.79 0.16 82);
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --gradient-hero: linear-gradient(
+    120deg,
+    color-mix(in oklab, var(--primary-deep) 92%, transparent),
+    color-mix(in oklab, var(--primary) 72%, transparent)
+  );
+  --shadow-gold: 0 10px 30px -12px color-mix(in oklab, var(--accent) 65%, transparent);
+  --shadow-card: 0 8px 30px -18px color-mix(in oklab, var(--primary-deep) 60%, transparent);
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-primary-deep: var(--primary-deep);
+  --font-sans: var(--font-sans);
+}
+
 @layer base {
   * {
     border-color: var(--color-border);
@@ -140,5 +178,19 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+}
+
+@utility reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+
+  &.is-visible {
+    opacity: 1;
+    transform: none;
   }
 }
