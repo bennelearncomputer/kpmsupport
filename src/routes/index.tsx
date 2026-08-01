@@ -54,7 +54,7 @@ const services = [
   {
     icon: Lightbulb,
     title: "Solusi Kelistrikan",
-    desc: "Konsultasi, audit energi, dan troubleshooting masalah kelistrikan kompleks.",
+    desc: "Konsultasi, Sistem Automasi, dan troubleshooting masalah kelistrikan kompleks.",
   },
 ];
 
