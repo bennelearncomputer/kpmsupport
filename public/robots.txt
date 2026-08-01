@@ -12,3 +12,6 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://kpmsupport.lovable.app/sitemap.xml
+
