@@ -69,17 +69,17 @@ function Index() {
           <a href="#beranda" className="flex min-w-0 items-center gap-3">
             <img
               src={logo.url}
-              alt="Logo KPM Electric — PT. Karya Putra Mandiri"
-              className="h-11 w-11 shrink-0 rounded-md object-cover sm:h-12 sm:w-12"
-              width={48}
-              height={48}
+              alt="Logo KPME — PT. Karya Putra Mandiri Electric"
+              className="h-12 w-auto shrink-0 object-contain sm:h-14"
+              width={56}
+              height={56}
             />
             <span className="min-w-0">
               <span className="block truncate text-sm font-extrabold tracking-tight text-primary sm:text-base">
-                KPM ELECTRIC
+                KPME
               </span>
               <span className="block truncate text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
-                Karya Putra Mandiri
+                PT. Karya Putra Mandiri Electric
               </span>
             </span>
           </a>
@@ -149,7 +149,7 @@ function Index() {
           <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:py-40">
             <Reveal className="max-w-3xl">
               <p className="mb-4 text-xs font-semibold uppercase tracking-[0.28em] text-accent">
-                PT. Karya Putra Mandiri
+                PT. Karya Putra Mandiri Electric
               </p>
               <h1 className="text-4xl font-black leading-[1.05] tracking-tight text-accent sm:text-6xl lg:text-7xl">
                 Tenaga Penuh, Solusi Pasti.
@@ -188,7 +188,7 @@ function Index() {
                 Tentang Kami
               </p>
               <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-primary sm:text-4xl">
-                Tentang KPM Electric
+                Tentang KPME
               </h2>
               <div className="mt-5 h-1 w-20 rounded-full bg-accent" />
               <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
@@ -290,8 +290,17 @@ function Index() {
           </div>
 
           <div className="border-t border-primary-foreground/15">
-            <div className="mx-auto max-w-7xl px-4 py-6 text-center text-xs text-primary-foreground/70 sm:px-6">
-              Copyright © 2026 PT. Karya Putra Mandiri Electric. All Rights Reserved.
+            <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-3 px-4 py-6 sm:flex-row sm:gap-4 sm:px-6">
+              <img
+                src={logo.url}
+                alt="Logo KPME"
+                className="h-9 w-auto object-contain opacity-90"
+                width={36}
+                height={36}
+              />
+              <span className="text-center text-xs text-primary-foreground/70">
+                Copyright © 2026 PT. Karya Putra Mandiri Electric. All Rights Reserved.
+              </span>
             </div>
           </div>
         </footer>
