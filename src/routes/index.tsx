@@ -4,20 +4,20 @@ import { Menu, X, Zap, Wrench, Server, Lightbulb, MapPin, Phone, MessageCircle }
 
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
-import logo from "@/assets/kpm-logo.asset.json";
+import logo from "@/assets/kpm-logo-new.jpeg.asset.json";
 import heroImg from "@/assets/hero-panel.jpg";
 import aboutImg from "@/assets/about-engineers.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "KPM Electric | Instalasi & Panel Listrik Industri" },
+      { title: "KPME | Instalasi & Panel Listrik Industri" },
       {
         name: "description",
         content:
-          "PT. Karya Putra Mandiri (KPM Electric) — mitra tepercaya instalasi, perawatan, pabrikasi panel listrik, dan solusi kelistrikan industri di Tangerang.",
+          "PT. Karya Putra Mandiri Electric (KPME) — mitra tepercaya instalasi, perawatan, pabrikasi panel listrik, dan solusi kelistrikan industri di Tangerang.",
       },
-      { property: "og:title", content: "KPM Electric | Solusi Kelistrikan Industri" },
+      { property: "og:title", content: "KPME | Solusi Kelistrikan Industri" },
       {
         property: "og:description",
         content:
