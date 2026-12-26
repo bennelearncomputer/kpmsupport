@@ -254,13 +254,16 @@ function Index() {
               <span className="block text-sm font-extrabold tracking-tight text-primary sm:text-base">
                 KPME
               </span>
-              <span className="block text-[9px] font-medium leading-tight tracking-[0.12em] text-muted-foreground sm:text-[10px] sm:tracking-[0.18em]">
+              <span
+                className="block truncate text-[9px] font-medium leading-tight tracking-[0.12em] text-muted-foreground sm:text-[10px] sm:tracking-[0.18em]"
+                title="PT. Karya Putra Mandiri Electric"
+              >
                 PT. Karya Putra Mandiri Electric
               </span>
             </span>
           </a>
 
-          <nav className="hidden items-center gap-1 md:flex">
+          <nav className="hidden items-center gap-1 lg:flex">
             {navLinks.map((l) => (
               <a
                 key={l.href}
@@ -278,7 +281,7 @@ function Index() {
           <Button
             variant="ghost"
             size="icon"
-            className="md:hidden"
+            className="lg:hidden"
             aria-label={open ? "Tutup menu" : "Buka menu"}
             onClick={() => setOpen((v) => !v)}
           >
@@ -287,7 +290,7 @@ function Index() {
         </div>
 
         {open && (
-          <nav className="border-t border-border bg-background px-4 pb-4 pt-2 md:hidden">
+          <nav className="border-t border-border bg-background px-4 pb-4 pt-2 lg:hidden">
             {navLinks.map((l) => (
               <a
                 key={l.href}
