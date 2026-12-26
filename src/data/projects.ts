@@ -98,8 +98,7 @@ export const projects: Project[] = [
     client: "Hotel Aston Cilegon",
     category: "Maintenance",
     scope: "MVMDP, LVMDP & transformator",
-    description:
-      "Perawatan dan pemeliharaan panel MVMDP, LVMDP, serta transformator untuk menjaga keandalan suplai listrik fasilitas hotel.",
+    description: "Perawatan dan pemeliharaan panel MVMDP, LVMDP, serta transformator.",
     image: "/portfolio/aston-cilegon.jpg",
   },
   {
@@ -108,7 +107,7 @@ export const projects: Project[] = [
     client: "Gedung Menara 1",
     category: "Maintenance",
     scope: "Panel LVMDP",
-    description: "Pemeliharaan panel LVMDP untuk menjaga keandalan distribusi listrik gedung.",
+    description: "Maintenance panel LVMDP.",
     image: "/portfolio/menara-1.jpg",
   },
   {
@@ -117,7 +116,7 @@ export const projects: Project[] = [
     client: "Apartemen Kensington Royal Suites",
     category: "Maintenance",
     scope: "Panel LVMDP",
-    description: "Pemeliharaan panel LVMDP pada sistem kelistrikan apartemen.",
+    description: "Maintenance panel LVMDP.",
     image: "/portfolio/kensington.jpg",
   },
   {
@@ -136,8 +135,7 @@ export const projects: Project[] = [
     client: "Hotel Santika ICE BSD",
     category: "Retrofit & Upgrade",
     scope: "Retrofit panel MVMDP",
-    description:
-      "Retrofit panel MVMDP untuk memastikan panel tegangan menengah bekerja dengan andal.",
+    description: "Retrofit panel MVMDP.",
     image: "/portfolio/santika-ice.jpg",
   },
   {
@@ -146,8 +144,7 @@ export const projects: Project[] = [
     client: "Mall Ciputra Tangerang",
     category: "Maintenance",
     scope: "LVMDP & MVMDP",
-    description:
-      "Pemeliharaan panel LVMDP dan MVMDP untuk menjaga keandalan kelistrikan kawasan mal.",
+    description: "Maintenance panel LVMDP dan MVMDP.",
     image: "/portfolio/mall-ciputra.jpg",
   },
   {
@@ -156,7 +153,7 @@ export const projects: Project[] = [
     client: "Gedung M2",
     category: "Maintenance",
     scope: "LVMDP, MVMDP & transformator",
-    description: "Pemeliharaan panel LVMDP, MVMDP, serta transformator gedung.",
+    description: "Maintenance panel LVMDP, MVMDP, serta transformator.",
     image: "/portfolio/gedung-m2.jpg",
   },
   {
@@ -165,7 +162,7 @@ export const projects: Project[] = [
     client: "PT. Naufarm",
     category: "Maintenance",
     scope: "LVMDP, MVMDP & transformator",
-    description: "Pemeliharaan panel LVMDP, MVMDP, serta transformator fasilitas industri.",
+    description: "Maintenance panel LVMDP, MVMDP, serta transformator.",
     image: "/portfolio/naufarm.jpg",
   },
   {
@@ -174,7 +171,7 @@ export const projects: Project[] = [
     client: "PLTMH Karekan, Banjarnegara",
     category: "Maintenance",
     scope: "Panel MVMDP 20 kV",
-    description: "Pemeliharaan panel MVMDP 20 kV pada pembangkit listrik tenaga mikro hidro.",
+    description: "Maintenance panel MVMDP 20 kV.",
     image: "/portfolio/pltmh-karekan.jpg",
   },
   {
@@ -183,7 +180,7 @@ export const projects: Project[] = [
     client: "Apartemen Pakubuwono Residence",
     category: "Maintenance",
     scope: "Panel LVMDP",
-    description: "Pemeliharaan panel LVMDP pada sistem kelistrikan apartemen.",
+    description: "Maintenance panel LVMDP.",
     image: "/portfolio/pakubuwono-lvmdr.jpg",
   },
 ];

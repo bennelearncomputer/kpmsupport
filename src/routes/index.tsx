@@ -79,7 +79,6 @@ export const Route = createFileRoute("/")({
             postalCode: "15342",
             addressCountry: "ID",
           },
-          areaServed: "Indonesia",
         }),
       },
     ],
@@ -143,7 +142,7 @@ const visi =
 
 const misi = [
   "Meningkatkan daya saing perusahaan di industri kelistrikan dengan mengembangkan pelayanan, standar pabrikasi panel, dan teknologi terbaik kepada konsumen.",
-  "Meningkatkan pelatihan SDM untuk menghasilkan teknisi dan tenaga kerja berkualitas tinggi, menciptakan lingkungan kerja yang kondusif dengan mengutamakan Keselamatan dan Kesehatan Kerja (K3).",
+  "Meningkatkan pelatihan SDM untuk menghasilkan teknisi dan tenaga kerja berkualitas tinggi, menciptakan lingkungan kerja yang kondusif dengan mengutamakan Keselamatan dan Kesehatan Kerja (K3), serta menyediakan lapangan kerja yang luas.",
 ];
 
 function Portfolio() {
